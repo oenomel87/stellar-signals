@@ -30,3 +30,5 @@ python pipeline/search.py 219338901 --download
 ```
 
 [TESS 자료](surveys/TESS/README.md) · [Gaia 자료](surveys/Gaia/README.md) · [웹사이트 관리](website/README.md) · [VSX 제출 이력](catalog/submissions.csv)
+
+[TIC 219338901 VSX 제출 전 검토표](objects/TIC-219338901/vsx/README.ko.md) · 미제출

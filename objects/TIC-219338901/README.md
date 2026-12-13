@@ -11,3 +11,5 @@
 [Gaia DR4](../../surveys/Gaia/README.md) independently samples the predicted secondary. [Depths](gaia_depth.csv) in G and RP favor the older of [two example models](dr4_compare.csv). BP instead brightens. Five G points in eclipse across four cycles constrain the fit. [Sensitivity tests](gaia_sensitivity.csv) span 2.85–3.01% in G. [Conditional mass trials](gaia_mass_grid.csv) do not include all model uncertainties.
 
 9개 구역의 주식·부식을 11.77530일 궤도로 설명했습니다. 50억 년을 가정한 모형에서 주성과 반성은 태양 질량의 0.539배와 0.146배입니다. 나이는 확정되지 않았고 개별 시선속도는 51건 모두 미산출입니다. G 대역 감소와 함께 청색 대역의 불일치도 남겨 두었습니다. 최초 발견이나 동역학적 질량 확정을 주장하지 않습니다.
+
+[VSX review packet](vsx/README.md) · [VSX 제출 전 검토표](vsx/README.ko.md) · Prepared, not submitted.

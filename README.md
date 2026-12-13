@@ -30,3 +30,5 @@ python pipeline/search.py 219338901 --download
 ```
 
 See [TESS inputs](surveys/TESS/README.md), [Gaia inputs](surveys/Gaia/README.md), and [website maintenance](website/README.md). Please cite the underlying surveys and the commit used. No new discovery or registry acceptance is claimed.
+
+[VSX preparation · TIC 219338901](objects/TIC-219338901/vsx/) — draft materials only.

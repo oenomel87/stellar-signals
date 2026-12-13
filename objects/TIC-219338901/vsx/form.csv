@@ -1,0 +1,19 @@
+field,proposed_value,notes
+Status,Prepared locally,Not submitted to VSX
+Name,2MASS J23385108-5910454,Existing identifier
+Other name,TIC 219338901,
+Other name,Gaia DR3 6489290727754963072,
+Other name,Gaia DR4 6489290727754963072,Same source ID
+RA J2000,23 38 51.08,354.71283541 deg
+Dec J2000,-59 10 45.4,-59.17927924 deg
+Type,EA,Algol-type morphology
+Type uncertain,Yes,Conservative classification
+Period,11.7752966,days
+Epoch,2458327.7683,HJD UTC primary minimum
+Maximum,16.80,Estimated mean V from Gaia DR3
+Maximum passband,V,Transformed
+Maximum uncertain,Yes,Not a measured maximum
+Minimum,0.14,Observed primary amplitude in mag
+Minimum is an amplitude,Yes,Not a faint magnitude
+Minimum custom passband,TESS,
+Minimum uncertain,Yes,Possible residual blending

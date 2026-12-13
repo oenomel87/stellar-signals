@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://archive.stsci.edu/hlsps/tars/sec_1_cam_2_ccd_2/hlsp_tars_tess_ffi_s0001-0000000219338901_tess_v01_lc.fits",
+    "sha256": "59537526dd5c64beda703530e93a01df093d4664b2ae81b9a107114467602742"
+  },
+  {
+    "url": "https://archive.stsci.edu/hlsps/tars/sec_28_cam_2_ccd_2/hlsp_tars_tess_ffi_s0028-0000000219338901_tess_v01_lc.fits",
+    "sha256": "6d5f1a58ac0621b98af09c474a7e84f9a1ee2f36ec69e23c680e684fb2b73d0a"
+  },
+  {
+    "url": "https://archive.stsci.edu/hlsps/tars/sec_68_cam_2_ccd_2/hlsp_tars_tess_ffi_s0068-0000000219338901_tess_v01_lc.fits",
+    "sha256": "f0eead5615d08ce25b3dc31b345d17e21271d2a0617012e9b0a5db6bc566b764"
+  },
+  {
+    "url": "https://archive.stsci.edu/hlsps/tars/sec_95_cam_2_ccd_2/hlsp_tars_tess_ffi_s0095-0000000219338901_tess_v01_lc.fits",
+    "sha256": "9bb9a0b7d8ff939806631f763bfd8c236998af49e35c4832a5d8368c6d6229ec"
+  },
+  {
+    "url": "https://archive.stsci.edu/hlsps/tars/sec_96_cam_2_ccd_1/hlsp_tars_tess_ffi_s0096-0000000219338901_tess_v01_lc.fits",
+    "sha256": "058572c5708bf5842710f00eedf52a4b3425b86b007820a48843c5e24eb7b280"
+  }
+]
