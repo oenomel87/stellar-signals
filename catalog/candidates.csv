@@ -1,0 +1,4 @@
+source_tic,target_tic,status,period_days,sectors,interpretation
+219338901,219338901,verified_signal,11.7752966,9,Probable eclipsing binary
+300013485,300013489,submitted,5.2145196,33,Possible eclipsing binary in a blended aperture
+269883650,269883650,rejected_event,,1,Background stripe at BTJD 1329.55148

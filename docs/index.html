@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stellar Signals · TESS Sector 1</title>
+<meta name="description" content="Explore 2,000 TESS light curves and three follow-up studies.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav><a class="logo" href="./"><svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="14" fill="none" stroke="currentColor"/><path fill="none" stroke="#ffc47e" stroke-width="2.2" d="M0 20H12L16 10L21 32L26 17L29 20H40"/></svg>Stellar Signals</a>
+<a href="#studies" data-ko="연구 사례">Studies</a><a href="#catalog" data-ko="표적 검색">Catalog</a><a class="gh" href="https://github.com/oenomel87/stellar-signals">GitHub ↗</a><button id="lang">한국어</button></nav></header>
+<main>
+<section class="night"><div class="wrap hero">
+<div><small>TESS &nbsp; / &nbsp; SECTOR 01</small>
+<h1 data-ko="별빛이 줄어든 순간">When starlight dips</h1>
+<p data-ko="작은 별이 큰 별 뒤로 숨었다가 다시 나타납니다. TIC 219338901에서 깊은 식과 얕은 식이 11.7753일마다 한 쌍으로 반복됩니다.">A smaller star slips behind its companion. In TIC 219338901, deep and shallow eclipses repeat in pairs every 11.7753 days.</p>
+<a class="action" href="#catalog" data-ko="표적 2,000개 탐색 ↓">Explore 2,000 targets ↓</a></div>
+<figure><div class="charthead"><strong>TIC 219338901</strong><div><button id="time" aria-pressed="true" data-ko="시간">Time</button><button id="phase" aria-pressed="false" data-ko="위상">Phase</button></div></div>
+<canvas id="hero" aria-label="TIC 219338901 light curve"></canvas>
+<figcaption id="caption"></figcaption></figure>
+</div></section>
+<div class="wrap">
+<section id="studies"><div class="heading"><h2 data-ko="연구 사례">Field notes</h2><a href="https://github.com/oenomel87/stellar-signals/tree/main/methodology" data-ko="분석 방법 ↗">Methods ↗</a></div>
+<div class="cards">
+<a href="https://github.com/oenomel87/stellar-signals/tree/main/objects/TIC-219338901"><small data-ko="주기 신호 검증">Verified signal</small><h3>TIC 219338901 ↗</h3><p data-ko="TESS 9개 구역에서 식 35회가 관측됐습니다. Gaia에서도 부식 때 밝기가 약 3% 감소했습니다.">35 eclipses across nine sectors. Gaia also caught the secondary eclipse, measuring a 3% dip in G.</p></a>
+<a href="https://github.com/oenomel87/tess-tic-300013485"><small data-ko="VSX 심사 요청">Submitted to VSX</small><h3>TIC 300013485 ↗</h3><p data-ko="TIC 300013489에서 관측한 5.21일 신호입니다. 이웃 별빛이 섞여 변광원은 아직 불확실합니다.">A 5.21-day signal in the aperture of TIC 300013489. Blended light leaves the source uncertain.</p></a>
+<a href="https://github.com/oenomel87/stellar-signals/tree/main/objects/TIC-269883650"><small data-ko="해당 사건 제외">Rejected event</small><h3>TIC 269883650 ↗</h3><p data-ko="영상 속 밝은 띠를 보정하자 0.274%였던 밝기 감소가 0.013%로 줄었습니다.">After correction for a moving stripe of background light, a 0.274% dip shrank to 0.013%.</p></a>
+</div></section>
+<section id="catalog"><div class="heading"><h2 data-ko="표적 카탈로그">Target catalog</h2><a href="stars.csv" download data-ko="CSV 내려받기 ↓">Download CSV ↓</a></div>
+<div class="controls"><input id="query" type="search" placeholder="Search TIC ID" aria-label="TIC ID">
+<select id="filter" aria-label="Sample"><option value="" data-ko="전체 표적">All targets</option><option value="group" data-ko="정밀 검토 10개">Shortlist · 10</option><option value="stable" data-ko="전후반 주파수 유사">Consistent frequency</option></select>
+<select id="sort" aria-label="Sort"><option value="" data-ko="원본 순서">Survey order</option><option value="spread" data-ko="변화 폭 큰 순">Largest spread</option><option value="mag" data-ko="밝은 순">Brightest first</option></select></div>
+<p class="hint" data-ko="행을 선택하면 광도곡선을 볼 수 있습니다. LS는 자동 탐색한 주기로, 공전주기와 다를 수 있습니다.">Select a row to inspect its light curve. The Lomb–Scargle (LS) peak may differ from the orbital period.</p>
+<div id="list"></div>
+<div class="pager"><output id="count" aria-live="polite"></output><button id="prev" data-ko="← 이전">← Previous</button><button id="next" data-ko="다음 →">Next →</button></div></section>
+<footer><b>Stellar Signals</b><span>TESS · Gaia DR4 &nbsp; / &nbsp; 2026-12-13</span><a href="https://github.com/oenomel87/stellar-signals">GitHub ↗</a></footer>
+</div></main>
+<dialog><form method="dialog"><button aria-label="Close">×</button></form><h2 id="title"></h2><p id="info"></p><canvas id="detail"></canvas><p id="note"></p><a id="mast" href="#">MAST ↗</a></dialog>
+<script src="app.js"></script>
+</body></html>

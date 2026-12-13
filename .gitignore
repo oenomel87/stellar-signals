@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+work/
+.DS_Store
+.env*
+.ruff_cache/
